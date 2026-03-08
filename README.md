@@ -1,0 +1,2 @@
+# NexusTradeCEO
+Noob
